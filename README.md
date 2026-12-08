@@ -11,5 +11,5 @@ A zero-dependency Python live-response triage utility built for **Incident Respo
 
 ## Usage
 Run via PowerShell or Command Prompt on a Windows endpoint:
-```text
+```text 
 py live_collector.py
